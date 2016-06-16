@@ -12,4 +12,4 @@
 * [百度开放云－物接入简介](https://bce.baidu.com/doc/IOT/ProductDescription.html#.E4.BB.8B.E7.BB.8D)
 * [MQTT协议](http://mqtt.org/)
 * [各种语言MQTT协议开源客户端下载](http://www.eclipse.org/paho/downloads.php)
-* [Java示例代码]（https://github.com/wgzoom/mqtt-test/blob/master/demo/src/main/java/com/wgzoom/mqtt/MqttDemo.java）
+* [Java示例代码](https://github.com/wgzoom/mqtt-test/blob/master/demo/src/main/java/com/wgzoom/mqtt/MqttDemo.java)
